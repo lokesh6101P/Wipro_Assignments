@@ -1,0 +1,28 @@
+JUNIT:-
+Introduction to Junit, 
+Setting Up Junit, 
+Writing Test Cases, 
+Assertions, 
+	@BeforeClass
+	@Before
+	@Test
+	@After
+	@AfterClass
+	
+Test Fixtures
+Parameterized Tests, 
+Test Suites, 
+Mockito,
+Rest Assured, 
+Code coverage
+
+Maven:
+	Project build tool
+
+pom.xml
+	<repositories>
+		<repository>
+		</repository>
+		<repository>
+		</repository>
+	</repositories>

@@ -1,0 +1,10 @@
+INDEX VERSION 1.134+D:\Batches_Mar25\Wipro_July-25\Session\Day6_Java8_Junit_26_07_25\Demo\SecondHalf\.metadata\.plugins\org.eclipse.jdt.core
+1870866157.index
+535417442.index
+1769334108.index
+4136269655.index
+1760486132.index
+411309691.index
+1865797976.index
+2262860760.index
+4058493774.index

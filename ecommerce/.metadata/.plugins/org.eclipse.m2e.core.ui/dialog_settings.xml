@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="D:\Batches_Mar25\Wipro_July-25\Session\Day6_Java8_Junit_26_07_25\Demo\SecondHalf\JunitEx6"/>
+			<item value="D:\Batches_Mar25\Wipro_July-25\Session\Day6_Java8_Junit_26_07_25\Demo\SecondHalf\JunitEx5"/>
+			<item value="D:\Batches_Mar25\Wipro_July-25\Session\Day6_Java8_Junit_26_07_25\Demo\SecondHalf\JunitEx4"/>
+			<item value="D:\Batches_Mar25\Wipro_July-25\Session\Day6_Java8_Junit_26_07_25\Demo\SecondHalf\JunitEx3"/>
+			<item value="D:\Batches_Mar25\Wipro_July-25\Session\Day6_Java8_Junit_26_07_25\Demo\SecondHalf\JunitEx2"/>
+			<item value="D:\Batches_Mar25\Wipro_July-25\Session\Day6_Java8_Junit_26_07_25\Demo\SecondHalf\JunitEx1"/>
+			<item value="D:\Batches_Mar25\Wipro_July-25\Session\Day6_Java8_Junit_26_07_25\Demo\SecondHalf\Prj1"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<item key="catalog" value="internal"/>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+			<item value="com.wipro"/>
+			<item value="com.wipro.JunitEx6"/>
+			<item value="com.wipro.JunitEx3"/>
+		</list>
+		<list key="groupId">
+			<item value="com.wipro"/>
+		</list>
+		<list key="artifactId">
+			<item value="JunitEx7"/>
+			<item value="JunitEx6"/>
+			<item value="JunitEx5"/>
+			<item value="JunitEx4"/>
+			<item value="JunitEx3"/>
+			<item value="JunitEx2"/>
+			<item value="JunitEx1"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+</section>
